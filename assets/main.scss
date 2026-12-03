@@ -11,6 +11,14 @@ html { scroll-behavior: smooth; }
 .site-main .text-container h4 { margin: 34px 0 20px; font-size: 2rem; font-weight: 600; }
 .site-main .text-container li { margin-bottom: 18px; line-height: 1.65; }
 .site-main p, .site-main li { overflow-wrap: anywhere; }
+.site-main .layout .details,
+.site-main .layout .content { min-width: 0; }
+.site-main .layout .details .link {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .section-nav { position: fixed; inset: 0 auto 0 0; width: 240px; padding: 44px 24px; overflow-y: auto; background: #f6f8fa; border-right: 1px solid #dfe5eb; z-index: 20; }
 .section-nav-name { display: block; color: #223c51; font-size: 2rem; font-weight: 600; text-decoration: none; }
 .section-nav-label { margin: 36px 0 12px; color: #5c6974; font-size: 1.2rem; text-transform: uppercase; letter-spacing: .12em; }
